@@ -40,6 +40,6 @@ There are other things that need to be done in parallel, prior to the v1 release
 
 In order to keep this project alive, we'll have to actively work on the following, whenever possible.
 
-- **Promote this library (spread the word)** [Project](https://github.com/vestrel00/contacts-android/projects/3), [Milestone](https://github.com/vestrel00/contacts-android/milestone/3)
 - **Consumer issues** [Project](https://github.com/vestrel00/contacts-android/projects/12)
-
+- **General maintenance** [Project](https://github.com/vestrel00/contacts-android/projects/13)
+- **Promote this library (spread the word)** [Project](https://github.com/vestrel00/contacts-android/projects/3), [Milestone](https://github.com/vestrel00/contacts-android/milestone/3)
