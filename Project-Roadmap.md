@@ -5,7 +5,7 @@ To be clear, all core functions have been implemented since v0.1.x and manually 
 
 ## Projects, milestones, and issues
 
-GitHub issues have been created for all of the work that needs to be done to get the library to the semantic version 1.0.x. All issues are part of a milestone, with the exception to consumer issues. All issues are also visible in projects for work tracking and visibility.
+GitHub issues have been created for all of the work that needs to be done to get the library to the semantic version 1.0.x. All issues are part of a milestone, with the exception to consumer issues and general maintenance. All issues are also visible in projects for work tracking and visibility.
 
 If you are unfamiliar with these GitHub features, I'll put it in terms of Jira tickets (which you might be more familiar with).
 
