@@ -1,6 +1,8 @@
 This page shows the remaining work that is required for this library to be considered worthy of the semantic version of
 v1.0.0 and above.
 
+> If you are looking for documentation, visit the [GitHub Pages](https://vestrel00.github.io/contacts-android/).
+
 To be clear, all core functions have been implemented since v0.1.x and manually tested by Vandolf. As far as Vandolf is concerned, this library is already production-ready as is, especially for daring/experimental consumers 😁 However, Vandolf cannot _professionally_ proclaim this to be production-ready without doing things that are considered essential for any library. 
 
 ## Projects, milestones, and issues
