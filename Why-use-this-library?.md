@@ -2,15 +2,15 @@ This project is written and maintained with ❤️ and 🔥 over 3+ years by [Va
 
 ## So, why use this?
 
-1. Project longevity.
+1. **Project longevity**
     - You can rest assured that this will support all foreseeable future versions of Android.
     - Development of this library began on December 2018 and has been under constant heavy development since.
-2. Feature completion.
+2. **Feature completion**
     - This library will provide you all of the tools that you will ever need when working with contacts.
-3. First-class support.
+3. **First-class support.**
     - Any issues or discussions you raise will be met with only the best-in-class, above-professional level support.
     - Some examples; **[1](https://github.com/vestrel00/contacts-android/issues/142#issuecomment-1000948529)**, **[2](https://github.com/vestrel00/contacts-android/issues/144#issuecomment-999430275)**, **[3](https://github.com/vestrel00/contacts-android/issues/116#issuecomment-982068673)**, **[4](https://github.com/vestrel00/contacts-android/discussions/195?converting=1#discussioncomment-2312108)**, **[5](https://github.com/vestrel00/contacts-android/discussions/194?converting=1#discussioncomment-2312092)**.
-4. Top-of-the-line, professional-grade documentation.
+4. **Professional-grade documentation**
     - Everything that you can do with this library, including (optional) deeper insight into the inner works of contacts, are fully documented.
     - https://vestrel00.github.io/contacts-android/
 
