@@ -11,7 +11,7 @@ This project is written and maintained with ❤️ and 🔥 over 3+ years by [Va
     - Any issues or discussions you raise will be met with only the best-in-class, above-professional level support.
     - Some examples; **[1](https://github.com/vestrel00/contacts-android/issues/142#issuecomment-1000948529)**, **[2](https://github.com/vestrel00/contacts-android/issues/144#issuecomment-999430275)**, **[3](https://github.com/vestrel00/contacts-android/issues/116#issuecomment-982068673)**, **[4](https://github.com/vestrel00/contacts-android/discussions/195?converting=1#discussioncomment-2312108)**, **[5](https://github.com/vestrel00/contacts-android/discussions/194?converting=1#discussioncomment-2312092)**.
 4. **Professional-grade documentation**
-    - Everything that you can do with this library, including (optional) deeper insight into the inner works of contacts, are fully documented.
+    - Everything that you can do with this library, including (optional) deeper insight into the inner workings of the Contacts Provider, are fully documented.
     - https://vestrel00.github.io/contacts-android/
 
 ## How does this library compare to other Contacts libraries?
