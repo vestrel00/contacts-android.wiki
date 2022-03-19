@@ -13,7 +13,3 @@ This project is written and maintained with ❤️ and 🔥 over 3+ years by [Va
 4. **Professional-grade documentation**
     - Everything that you can do with this library, including (optional) deeper insight into the inner workings of the Contacts Provider, are fully documented.
     - https://vestrel00.github.io/contacts-android/
-
-## How does this library compare to other Contacts libraries?
-
-TODO Comparison table
