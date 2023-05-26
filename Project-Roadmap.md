@@ -22,7 +22,7 @@ The above mappings can be subjective but it works when thinking about this repos
 In order to get to the first production-ready version of the library, we have to complete the following milestones in chronological order. Each milestone, and all issues belonging to it, are added to a project kanban board for visibility amongst  consumers, visitors, and contributors.
 
 1. ✅ **v0.1.x - Complete core functions and documentations** [Project](https://github.com/vestrel00/contacts-android/projects/1), [Milestone](https://github.com/vestrel00/contacts-android/milestone/1)
-1. 🔜 **v0.2.x - Complete sample app** [Project](https://github.com/vestrel00/contacts-android/projects/4), [Milestone](https://github.com/vestrel00/contacts-android/milestone/4)
+1. 🔛 **v0.2.x - Complete sample app** [Project](https://github.com/vestrel00/contacts-android/projects/4), [Milestone](https://github.com/vestrel00/contacts-android/milestone/4)
     - 🔥🔥 We are here! 🔥🔥🔥
 1. **v0.3.x - Integrate additional APIs to sample app** [Project](https://github.com/vestrel00/contacts-android/projects/5), [Milestone](https://github.com/vestrel00/contacts-android/milestone/5)
 1. **v0.4.x - Extract code from sample app for reuse or reference** [Project](https://github.com/vestrel00/contacts-android/projects/6), [Milestone](https://github.com/vestrel00/contacts-android/milestone/6)
