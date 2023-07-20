@@ -17,26 +17,24 @@ If you are unfamiliar with these GitHub features, I'll put it in terms of Jira t
 
 The above mappings can be subjective but it works when thinking about this repository. 
 
-## The road to v1.0.x
+## The road to v1...
 
 In order to get to the first production-ready version of the library, we have to complete the following milestones in chronological order. Each milestone, and all issues belonging to it, are added to a project kanban board for visibility amongst  consumers, visitors, and contributors.
 
 1. ✅ **v0.1.x - Complete core functions and documentations** [Project](https://github.com/vestrel00/contacts-android/projects/1), [Milestone](https://github.com/vestrel00/contacts-android/milestone/1)
-1. ✅ **v0.2.x - Complete sample app** [Project](https://github.com/vestrel00/contacts-android/projects/4), [Milestone](https://github.com/vestrel00/contacts-android/milestone/4)
-1. 🔛 **v0.3.x - Integrate additional APIs to sample app** [Project](https://github.com/vestrel00/contacts-android/projects/5), [Milestone](https://github.com/vestrel00/contacts-android/milestone/5)
+2. ✅ **v0.2.x - Complete sample app** [Project](https://github.com/vestrel00/contacts-android/projects/4), [Milestone](https://github.com/vestrel00/contacts-android/milestone/4)
+3. 🔛 **v0.3.x - Integrate additional APIs to sample app** [Project](https://github.com/vestrel00/contacts-android/projects/5), [Milestone](https://github.com/vestrel00/contacts-android/milestone/5)
     - 🔥🔥 We are here! 🔥🔥🔥
-1. **v0.4.x - Extract code from sample app for reuse or reference** [Project](https://github.com/vestrel00/contacts-android/projects/6), [Milestone](https://github.com/vestrel00/contacts-android/milestone/6)
-1. **v0.5.x - Code quality and coverage** [Project](https://github.com/vestrel00/contacts-android/projects/7), [Milestone](https://github.com/vestrel00/contacts-android/milestone/7)
-1. **v0.6.x - Kotlin Flow extensions** [Project](https://github.com/vestrel00/contacts-android/projects/8), [Milestone](https://github.com/vestrel00/contacts-android/milestone/8)
-1. **v0.7.x - Reactive extensions** [Project](https://github.com/vestrel00/contacts-android/projects/9), [Milestone](https://github.com/vestrel00/contacts-android/milestone/9)
-1. **v0.8.x - Update dependencies and tools** [Project](https://github.com/vestrel00/contacts-android/projects/10), [Milestone](https://github.com/vestrel00/contacts-android/milestone/10)
-1. **v0.9.x - Prep for v1 release** [Project](https://github.com/vestrel00/contacts-android/projects/11), [Milestone](https://github.com/vestrel00/contacts-android/milestone/11)
+4. **v0.4.x - Extract code from sample app for reuse or reference** [Project](https://github.com/vestrel00/contacts-android/projects/6), [Milestone](https://github.com/vestrel00/contacts-android/milestone/6)
+5. **v0.5.x - Code quality and coverage** [Project](https://github.com/vestrel00/contacts-android/projects/7), [Milestone](https://github.com/vestrel00/contacts-android/milestone/7)
+6. **v0.6.x - Update dependencies and tools** [Project](https://github.com/vestrel00/contacts-android/projects/10), [Milestone](https://github.com/vestrel00/contacts-android/milestone/10)
+7. **v0.7.x - Prep for v1 release** [Project](https://github.com/vestrel00/contacts-android/projects/11), [Milestone](https://github.com/vestrel00/contacts-android/milestone/11)
 
-## Additional features for v1
+## After v1...
 
-[Project](https://github.com/vestrel00/contacts-android/projects/2), [Milestone](https://github.com/vestrel00/contacts-android/milestone/2)
-
-There are other things that need to be done in parallel, prior to the v1 release. These things are not part of any particular v0.x.x release. They can be worked on at any point.
+- **Kotlin Flow extensions** [Project](https://github.com/vestrel00/contacts-android/projects/8), [Milestone](https://github.com/vestrel00/contacts-android/milestone/8)
+- **Reactive extensions** [Project](https://github.com/vestrel00/contacts-android/projects/9), [Milestone](https://github.com/vestrel00/contacts-android/milestone/9)
+- **More awesome features!** [Project](https://github.com/vestrel00/contacts-android/projects/2), [Milestone](https://github.com/vestrel00/contacts-android/milestone/2)
 
 ## Project maintenance
 
