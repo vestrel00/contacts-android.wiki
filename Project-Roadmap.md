@@ -19,7 +19,7 @@ The above mappings can be subjective but it works when thinking about this repos
 
 ## The road to v1...
 
-In order to get to the first production-ready version of the library, we have to complete the following milestones in chronological order. Each milestone, and all issues belonging to it, are added to a project kanban board for visibility amongst  consumers, visitors, and contributors.
+In order to get to the first _truly official_ production version of the library, we have to complete the following milestones in chronological order. Each milestone, and all issues belonging to it, are added to a project kanban board for visibility amongst  consumers, visitors, and contributors.
 
 1. ✅ **v0.1.x - Complete core functions and documentations** [Project](https://github.com/vestrel00/contacts-android/projects/1), [Milestone](https://github.com/vestrel00/contacts-android/milestone/1)
 2. ✅ **v0.2.x - Complete sample app** [Project](https://github.com/vestrel00/contacts-android/projects/4), [Milestone](https://github.com/vestrel00/contacts-android/milestone/4)
