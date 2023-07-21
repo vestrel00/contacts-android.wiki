@@ -27,8 +27,6 @@ In order to get to the first production-ready version of the library, we have to
     - 🔥🔥 We are here! 🔥🔥🔥
 4. **v0.4.x - Extract code from sample app for reuse or reference** [Project](https://github.com/vestrel00/contacts-android/projects/6), [Milestone](https://github.com/vestrel00/contacts-android/milestone/6)
 5. **v0.5.x - Code quality and coverage** [Project](https://github.com/vestrel00/contacts-android/projects/7), [Milestone](https://github.com/vestrel00/contacts-android/milestone/7)
-6. **v0.6.x - Update dependencies and tools** [Project](https://github.com/vestrel00/contacts-android/projects/10), [Milestone](https://github.com/vestrel00/contacts-android/milestone/10)
-7. **v0.7.x - Prep for v1 release** [Project](https://github.com/vestrel00/contacts-android/projects/11), [Milestone](https://github.com/vestrel00/contacts-android/milestone/11)
 
 ## After v1...
 
