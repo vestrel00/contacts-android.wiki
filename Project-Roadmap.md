@@ -6,7 +6,7 @@ To be clear, all core functions have been implemented since version 0.1.0 and ma
 
 ## Projects, milestones, and issues
 
-GitHub issues have been created for all of the work that needs to be done to get the library to the semantic version 1.0.0. All issues are part of a milestone, except some issues raised by the community. All issues are also visible in projects for work tracking and visibility.
+GitHub issues have been created for all of the work that needs to be done to get the library to the [semantic version](https://semver.org/) 1.0.0. All issues are part of a milestone, except some issues raised by the community. All issues are also visible in projects for work tracking and visibility.
 
 If you are unfamiliar with these GitHub features, I'll put it in terms of Jira tickets (which you might be more familiar with).
 
