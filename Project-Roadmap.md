@@ -19,7 +19,8 @@ The above mappings can be subjective but it works when thinking about this repos
 ## [Pre-v1](https://github.com/users/vestrel00/projects/3)
 
 > ℹ️ _Some issues raised by the community may go into this project but not belonging to a milestone._
-> ⚠️ _Prior to 1.0.0, minor version bumps may contain breaking changes (e.g. 0.3.2 -> 0.4.0)_
+
+> ⚠️ _Prior to version 1.0.0, minor version bumps may contain breaking changes (e.g. 0.3.2 -> 0.4.0)_
 
 - ✅ [Complete core functions and documentations](https://github.com/vestrel00/contacts-android/milestone/1)
 - ✅ [Complete sample app](https://github.com/vestrel00/contacts-android/milestone/4)
