@@ -2,7 +2,7 @@ This page shows the planned work/issues pre/post version 1.0.0.
 
 > ℹ️ _If you are looking for documentation, visit the [GitHub Pages](https://vestrel00.github.io/contacts-android/)._
 
-To be clear, all core functions have been implemented since version 0.1.0 and manually tested by me (Vandolf | @vestrel00). As far as I'm is concerned, this library is already production-ready as is! However, I cannot _professionally_ proclaim this to be _officially_ production-grade without doing things that are considered essential for any library's 1.0.0 release and beyond. 
+To be clear, all core functions have been implemented since version 0.1.0 and manually tested by me (Vandolf | @vestrel00). As far as I'm concerned, this library is already production-ready as is! However, I cannot _professionally_ proclaim this to be _officially_ production-grade without doing things that are considered essential for any library's 1.0.0 release and beyond. 
 
 ## Projects, milestones, and issues
 
